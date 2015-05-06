@@ -5,6 +5,19 @@
 As per MIPI DPHY spec, 
 
 
+![Meaning of UI](https://github.com/hvaibhav/Personal-Wikies/blob/master/images/csi2-ui.png)
+
+
+
+
+## Data Lane and Clock Lane timing waveforms
+
+
+![Data Lane timing Waveform](https://github.com/hvaibhav/Personal-Wikies/blob/master/images/csi2-sot.png)
+
+
+
+![Clock Lane timing Waveform](https://github.com/hvaibhav/Personal-Wikies/blob/master/images/csi2-clk-lane-waveform.png)
 
 # References
 
