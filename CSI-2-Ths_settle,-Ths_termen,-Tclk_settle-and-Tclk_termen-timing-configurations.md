@@ -12,12 +12,21 @@ As per MIPI DPHY spec,
 
 ## Data Lane and Clock Lane timing waveforms
 
+Below is the table which explains the sequence flow of CSI protocol and its timing requirements
+
+
+
+Start of Transmission waveform
 
 ![Data Lane timing Waveform](https://github.com/hvaibhav/Personal-Wikies/blob/master/images/csi2-sot.png)
 
 
 
+
 ![Clock Lane timing Waveform](https://github.com/hvaibhav/Personal-Wikies/blob/master/images/csi2-clk-lane-waveform.png)
+
+
+![Clock Lane transmission](https://github.com/hvaibhav/Personal-Wikies/blob/master/images/csi2-clk-transmission.png)
 
 # References
 
